@@ -1,2 +1,11 @@
-# mars-base-inventory-Aaron
-Examen Entornos Desarrollo
+Control de Inventario - Estación Marte Alpha.
+
+Módulos Operativos:
+(Texto placeholder para esta sección que no se que poner)
+Módulos iniciales:
+■ Oxígeno (Nivel: 95%)
+■ Agua (Nivel: 80%)
+
+
+
+
